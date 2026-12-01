@@ -1394,6 +1394,8 @@
 
  * [dotnet 警惕判断文件是否存在因为检查网络资源造成超长等待](dotnet-警惕判断文件是否存在因为检查网络资源造成超长等待.md)
 
+ * [dotnet 警惕构建路径带波浪线导致构建时间极长问题](dotnet-警惕构建路径带波浪线导致构建时间极长问题.md)
+
  * [dotnet 警惕设置 StreamReader 的 BaseStream 的 Position 属性](dotnet-警惕设置-StreamReader-的-BaseStream-的-Position-属性.md)
 
  * [dotnet 让 C# 可以通过动态生成 HLSL 使用 DX12 的 GPU 并行计算库 ComputeSharp 的简介](dotnet-让-C-可以通过动态生成-HLSL-使用-DX12-的-GPU-并行计算库-ComputeSharp-的简介.md)
