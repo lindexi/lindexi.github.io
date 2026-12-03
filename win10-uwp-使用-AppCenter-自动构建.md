@@ -11,6 +11,8 @@
 
 <!-- 标签：uwp,DevOps,AzureDevOps -->
 
+现在这个 appcenter 已经停用了，本文内容已失效
+
 首先打开 [https://appcenter.ms/](https://appcenter.ms/) 使用微软的账号或 github 账号登陆
 
 <!-- ![](image/win10 uwp 使用 AppCenter 自动构建/win10 uwp 使用 AppCenter 自动构建0.png) -->
