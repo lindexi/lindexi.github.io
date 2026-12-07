@@ -932,6 +932,8 @@
 
  * [dotnet WinUI3 Win2D 翻转图片](dotnet-WinUI3-Win2D-翻转图片.md)
 
+ * [dotnet WPF 内核池占用调查工具 PoolScope 简介](dotnet-WPF-内核池占用调查工具-PoolScope-简介.md)
+
  * [dotnet WPF 实现端口占用检测与自动查找可用端口](dotnet-WPF-实现端口占用检测与自动查找可用端口.md)
 
  * [dotnet X11 多次调用 XPutImage 是否能做到渲染同步](dotnet-X11-多次调用-XPutImage-是否能做到渲染同步.md)
