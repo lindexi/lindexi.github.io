@@ -1699,6 +1699,9 @@ ntdll.dll!_DbgUiRemoteBreakin
 
 [VisualStudio 使用 FastTunnel 辅助搭建远程调试环境](https://blog.lindexi.com/post/VisualStudio-%E4%BD%BF%E7%94%A8-FastTunnel-%E8%BE%85%E5%8A%A9%E6%90%AD%E5%BB%BA%E8%BF%9C%E7%A8%8B%E8%B0%83%E8%AF%95%E7%8E%AF%E5%A2%83.html )
 
+[dotnet WPF 内核池占用调查工具 PoolScope 简介](https://blog.lindexi.com/post/dotnet-WPF-%E5%86%85%E6%A0%B8%E6%B1%A0%E5%8D%A0%E7%94%A8%E8%B0%83%E6%9F%A5%E5%B7%A5%E5%85%B7-PoolScope-%E7%AE%80%E4%BB%8B.html )
+<!-- [dotnet WPF 内核池占用调查工具 PoolScope 简介 - lindexi - 博客园](https://www.cnblogs.com/lindexi/p/23902205 ) -->
+
 ### ProcessExplorer
 
 工具下载地址： <https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer>
