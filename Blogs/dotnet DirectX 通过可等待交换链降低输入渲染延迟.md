@@ -1322,3 +1322,7 @@ git pull origin db627230f9d565b3b6839a978582f872bcbacfd5
 ```
 
 获取代码之后，进入 DirectX/D2D/JecekelbereLaiwharhowhelli 文件夹，即可获取到源代码
+
+补充：
+
+在 VR 领域还有 Late Latching（延迟锁存 / 晚锁存） 的概念
